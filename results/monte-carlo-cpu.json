@@ -1,0 +1,120 @@
+{
+  "option": [
+    100,
+    100,
+    365,
+    0.03,
+    0.01,
+    0.25,
+    "call"
+  ],
+  "analytical_price": 10.762394626337139,
+  "target_ci_half_width": 0.1,
+  "replicates": 32,
+  "first_seed": 100,
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "results": {
+    "plain": [
+      {
+        "observations": 1024,
+        "payoff_evaluations_including_pilot": 1024,
+        "median_ci95_half_width": 1.0616059238439828,
+        "covered": 32,
+        "rmse": 0.5004766748725304,
+        "median_kernel_ns": 39521.0
+      },
+      {
+        "observations": 4096,
+        "payoff_evaluations_including_pilot": 4096,
+        "median_ci95_half_width": 0.5313677983005658,
+        "covered": 30,
+        "rmse": 0.2624462610312648,
+        "median_kernel_ns": 154645.5
+      },
+      {
+        "observations": 16384,
+        "payoff_evaluations_including_pilot": 16384,
+        "median_ci95_half_width": 0.265770980504224,
+        "covered": 30,
+        "rmse": 0.1279135360941891,
+        "median_kernel_ns": 617312.5
+      },
+      {
+        "observations": 65536,
+        "payoff_evaluations_including_pilot": 65536,
+        "median_ci95_half_width": 0.13340519712995466,
+        "covered": 31,
+        "rmse": 0.05918271308689546,
+        "median_kernel_ns": 2455958.0
+      }
+    ],
+    "antithetic": [
+      {
+        "observations": 1024,
+        "payoff_evaluations_including_pilot": 2048,
+        "median_ci95_half_width": 0.5903304175955817,
+        "covered": 31,
+        "rmse": 0.3394259728733957,
+        "median_kernel_ns": 42437.5
+      },
+      {
+        "observations": 4096,
+        "payoff_evaluations_including_pilot": 8192,
+        "median_ci95_half_width": 0.2965847064536019,
+        "covered": 28,
+        "rmse": 0.18175589148627758,
+        "median_kernel_ns": 167854.5
+      },
+      {
+        "observations": 16384,
+        "payoff_evaluations_including_pilot": 32768,
+        "median_ci95_half_width": 0.1480025256074854,
+        "covered": 32,
+        "rmse": 0.06753583451450253,
+        "median_kernel_ns": 667354.0
+      },
+      {
+        "observations": 65536,
+        "payoff_evaluations_including_pilot": 131072,
+        "median_ci95_half_width": 0.07417615893233157,
+        "covered": 30,
+        "rmse": 0.03777598886112045,
+        "median_kernel_ns": 2654333.5
+      }
+    ],
+    "control": [
+      {
+        "observations": 1024,
+        "payoff_evaluations_including_pilot": 6144,
+        "median_ci95_half_width": 0.15383891830805174,
+        "covered": 31,
+        "rmse": 0.07671273033909831,
+        "median_kernel_ns": 119833.5
+      },
+      {
+        "observations": 4096,
+        "payoff_evaluations_including_pilot": 12288,
+        "median_ci95_half_width": 0.07762698386644531,
+        "covered": 32,
+        "rmse": 0.03420290569773633,
+        "median_kernel_ns": 244708.5
+      },
+      {
+        "observations": 16384,
+        "payoff_evaluations_including_pilot": 36864,
+        "median_ci95_half_width": 0.03866617434781972,
+        "covered": 32,
+        "rmse": 0.014671777989463074,
+        "median_kernel_ns": 745500.0
+      },
+      {
+        "observations": 65536,
+        "payoff_evaluations_including_pilot": 135168,
+        "median_ci95_half_width": 0.019343715199851796,
+        "covered": 31,
+        "rmse": 0.008999334001908416,
+        "median_kernel_ns": 2731271.0
+      }
+    ]
+  }
+}

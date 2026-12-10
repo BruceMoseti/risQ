@@ -1,0 +1,4 @@
+/build/
+/slate/target/
+/.venv/
+__pycache__/

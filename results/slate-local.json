@@ -1,0 +1,35 @@
+{
+  "Slate": {
+    "committed_batches": 512,
+    "mutations": 2048,
+    "queries_per_arm": 8192,
+    "commit_ns_total": 1541513297,
+    "compaction_ns": 10201084,
+    "reopen_ns": 234125,
+    "uncompacted": {
+      "tables": 16,
+      "bytes": 174592,
+      "p50_read_ns": 11958,
+      "p99_read_ns": 55667
+    },
+    "compacted": {
+      "tables": 1,
+      "bytes": 174112,
+      "p50_read_ns": 10875,
+      "p99_read_ns": 12125
+    },
+    "read_checksum_hex": "ab26873aa6b9fc66",
+    "same_logical_rows": true
+  },
+  "LevelDB": {
+    "engine": "LevelDB 1.23",
+    "compression": false,
+    "sync_batches": true,
+    "compacted": true,
+    "committed_batches": 512,
+    "queries": 8192,
+    "p50_read_ns": 1458,
+    "p99_read_ns": 3791,
+    "read_checksum_hex": "ab26873aa6b9fc66"
+  }
+}
